@@ -13,17 +13,17 @@
 
 / {
     macros {
-        // Placeholder macros for the M0/M1 keys — fill in the bindings you want.
+        // Placeholder macros for the M0/M1 keys — replace &none with real steps.
         macro_0: macro_0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <>;
+            bindings = <&none>;
         };
 
         macro_1: macro_1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <>;
+            bindings = <&none>;
         };
     };
 
