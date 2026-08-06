@@ -1,0 +1,9 @@
+file_format: "1"
+id: kxn_la65
+name: KXN LA65
+type: shield
+url: https://github.com/valegui
+requires:
+  - nice_nano_v2
+features:
+  - keys

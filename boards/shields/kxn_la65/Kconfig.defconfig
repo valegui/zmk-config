@@ -1,0 +1,6 @@
+if SHIELD_KXN_LA65
+
+config ZMK_KEYBOARD_NAME
+    default "kxn_la65"
+
+endif # SHIELD_KXN_LA65
