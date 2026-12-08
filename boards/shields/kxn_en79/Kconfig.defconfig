@@ -1,0 +1,7 @@
+if SHIELD_KXN_EN79
+
+# Name shown in the Bluetooth menu and in ZMK Studio (max 16 characters)
+config ZMK_KEYBOARD_NAME
+    default "KXN EN79"
+
+endif
